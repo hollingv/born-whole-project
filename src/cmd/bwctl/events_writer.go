@@ -55,7 +55,7 @@ func parseBSMDate(s string) data.Date {
 }
 
 const bsmEventsURL = "https://www.bloodstainedmen.com/about-us/events/"
-const bsmOrgID = "blood-stained-men"
+const bsmOrgID = "bloodstainedmen"
 
 var eventsHTTPClient = &http.Client{Timeout: 15 * time.Second}
 
