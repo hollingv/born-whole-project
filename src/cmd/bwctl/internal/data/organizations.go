@@ -83,7 +83,7 @@ var OrgGroups = []OrgGroup{
 		Type: "Legal",
 		Organizations: []Organization{
 			{
-				ID:           "intact-global",
+				ID:           "intactglobal",
 				Name:         "Intact Global",
 				Description:  "Support our mission to protect all children from forced, non-religious genital cutting.",
 				Website:      "https://intactglobal.org",
@@ -134,7 +134,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "circumcision-law-reform",
+				ID:           "circumcisionlawreform",
 				Name:         "Circumcision Law Reform",
 				Description:  "Protecting children, youth and parents from the harm of circumcision",
 				Website:      "https://circumcisionlawreform.org/",
@@ -229,7 +229,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "nocirc-michigan",
+				ID:           "nocircmichigan",
 				Name:         "NOCIRC of Michigan",
 				Description:  "Preventing Circumcision in Michigan",
 				Website:      "https://nocircofmi.org/",
@@ -246,7 +246,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "intact-america",
+				ID:           "intactamerica",
 				Name:         "Intact America",
 				Description:  "Changing the Way America thinks about circumcision",
 				Website:      "https://intactamerica.org",
@@ -263,7 +263,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "your-whole-baby",
+				ID:           "yourwholebaby",
 				Name:         "Your Whole Baby",
 				Description:  "The trusted resource for information on circumcision and the foreskin",
 				Website:      "https://yourwholebaby.org",
@@ -280,7 +280,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "intacivist-circle",
+				ID:           "intacivistcircle",
 				Name:         "Intactivist Circle",
 				Description:  "Circumcision Ends with Us",
 				Website:      "https://intactivist.org",
@@ -297,7 +297,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "hegemon-media",
+				ID:           "hegemonmedia",
 				Name:         "Hegemon Media",
 				Description:  "Brendon Marotta is a filmmaker, author, and journalist.",
 				Website:      "https://www.hegemonmedia.com/",
@@ -314,7 +314,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "little-images",
+				ID:           "littleimages",
 				Name:         "Little Images",
 				Description:  "And God saw everything that he had made, and, behold, it was very good.",
 				Website:      "https://littleimages.org/",
@@ -353,7 +353,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "saving-our-sons",
+				ID:           "savingsoursons",
 				Name:         "Saving Our Sons",
 				Description:  "An educational grassroots effort providing research based materials on intact health and circumcision.",
 				Website:      "https://savingsons.org",
@@ -370,7 +370,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "blood-stained-men",
+				ID:           "bloodstainedmen",
 				Name:         "Blood Stained Men",
 				Description:  "To warn the American people that circumcision is cruel, worthless, and destructive",
 				Website:      "https://bloodstainedmen.com",
@@ -387,7 +387,7 @@ var OrgGroups = []OrgGroup{
 				},
 			},
 			{
-				ID:           "cock-fight",
+				ID:           "cockfight",
 				Name:         "CockFight",
 				Description:  "We empower the next generation of parents to safeguard the next generation of boys from circumcision.",
 				Website:      "https://cockfight.org",

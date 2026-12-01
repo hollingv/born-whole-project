@@ -19,12 +19,12 @@ var DonationItems = []DonationItem{
 	{
 		Description: "Support Intact Global's legal challenge in Hadachek v. Oregon — a historic case seeking equal protection for all children.",
 		URL:         "https://www.intactglobal.org/support/donate",
-		OrgID:       "intact-global",
+		OrgID:       "intactglobal",
 	},
 	{
 		Description: "Back Intact Global's Fight for Equal Protection in Colorado",
 		URL:         "https://www.gofundme.com/f/back-intact-globals-fight-for-equal-protection-in-colorado",
-		OrgID:       "intact-global",
+		OrgID:       "intactglobal",
 	},
 	{
 		Description: "Critical Call to Support Boys' and Men's Well Being",
