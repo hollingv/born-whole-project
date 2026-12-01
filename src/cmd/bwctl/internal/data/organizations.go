@@ -220,7 +220,7 @@ var OrgGroups = []OrgGroup{
 				NewsUrl:      "",
 				EventsUrl:    "",
 				DonateUrl:    "",
-				ContactUsUrl: "",
+				ContactUsUrl: "https://thecasetowait.org/contact.html",
 				SocialSites: SocialSites{
 					Facebook:  "",
 					X:         "",
