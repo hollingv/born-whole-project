@@ -1664,9 +1664,9 @@ h2.resource-category-heading {
 .resource-link-btn:hover { opacity: 0.85; }
 .video-embed {
     position: relative;
-    width: 100%;
-    padding-top: 56.25%; /* 16:9 aspect ratio */
-    margin-top: 1rem;
+    width: 70%;
+    padding-top: 39.375%; /* 56.25% * 0.70 — maintains 16:9 at 70% width */
+    margin: 1rem auto;
 }
 .video-embed iframe {
     position: absolute;
