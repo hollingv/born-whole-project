@@ -2,6 +2,18 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## v0.60.0 - 2026-12-02
+#### Features
+- (**for-parents**) include 'Learn more from ...' on each section - (564e735) - hollingv
+- (**key-facts**) add American Circumcision movie - (19a660a) - hollingv
+- (**organization**) add the ContactUsURL - (acfc5c2) - hollingv
+- (**ui**) add simple text about waiting to for-parents.html - (3c7a2e8) - hollingv
+- (**ui**) make video preview about 30% smaller on key-facts.html - (c0e9bb4) - hollingv
+#### Refactoring
+- (**organizations**) remove hyphens from org ID fields - (b52994d) - hollingv
+
+- - -
+
 ## v0.59.0 - 2026-11-28
 #### Features
 - (**organizations**) add The Case to Wait.org - (5e15ea0) - hollingv
