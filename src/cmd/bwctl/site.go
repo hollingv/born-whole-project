@@ -510,6 +510,7 @@ var siteCmd = &cobra.Command{
 			"homeEventGroups":   homeEventGroups,
 			"orgsBySocial":      orgsBySocial,
 			"hasOverview":       func(id string) bool { return overwithOverview[id] },
+			"orgByID":           func(id string) *data.Organization { return data.FindOrgByID(id) },
 			"slug": func(s string) string {
 				s = strings.ToLower(s)
 				s = strings.ReplaceAll(s, " & ", "-and-")
