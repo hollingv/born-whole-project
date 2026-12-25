@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## v0.61.0 - 2026-12-25
+#### Features
+- (**ui**) use hyperlinks instead of confusing blue button links - (334a4d7) - hollingv
+
+- - -
+
 ## v0.60.0 - 2026-12-02
 #### Features
 - (**for-parents**) include 'Learn more from ...' on each section - (564e735) - hollingv
